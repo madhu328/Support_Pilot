@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: supportpilot
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: SUPPORT_TRACE
+        value: "false"

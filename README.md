@@ -25,6 +25,10 @@ By default tracing is disabled. Set SUPPORT_TRACE=true and LANGSMITH_API_KEY to 
 
 ## Deployment
 Docker: build with docker build -t supportpilot . and run with docker run --rm -p 7860:7860 --env ADMIN_TOKEN --mount source=supportpilot,target=/data supportpilot.
-A Hugging Face Docker Space may run on free CPU Basic hardware. Configure ADMIN_TOKEN as a Space secret. Free storage is ephemeral; tickets can be lost on restart. Do not use the demo for real customer data without persistent storage, abuse controls, privacy review and a real business knowledge base.
+Render Blueprint (render.yaml) explicitly selects the free web service plan and generates the admin token. Use a workspace without a payment method to avoid overage charges. Free storage is ephemeral; tickets can be lost on restart or idle shutdown. Hugging Face Docker Spaces now require a paid subscription and are not a free alternative. Do not use the demo for real customer data without persistent storage, abuse controls, privacy review and a real business knowledge base.
 
 No real user counts, usage period, automation percentage or improvement claims are asserted.
+
+## Verified local demo results
+60 synthetic cases: routed 60/60; naive 46/60 expected source/route matches. Three automated tests passed. These are not RAGAS scores or production metrics.
+

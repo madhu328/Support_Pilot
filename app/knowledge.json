@@ -1,0 +1,10 @@
+[
+ {"id":"shipping","title":"Shipping","intent":"orders","keywords":"shipping delivery arrive dispatch tracking package shipment","text":"Demo shop ships standard orders within 3–5 business days. Tracking is emailed after dispatch."},
+ {"id":"returns","title":"Returns","intent":"policies","keywords":"return refund exchange unwanted damaged","text":"Demo shop accepts unused items within 30 days of delivery with proof of purchase. Refunds take 5–7 business days after inspection."},
+ {"id":"hours","title":"Opening hours","intent":"general","keywords":"hours open close opening weekend monday saturday","text":"Demo shop is open Monday to Saturday, 10 AM to 6 PM local time. It is closed on Sundays."},
+ {"id":"payment","title":"Payment","intent":"policies","keywords":"payment card cash pay accepted methods","text":"Demo shop accepts debit cards, credit cards and cash in store. Online orders accept cards."},
+ {"id":"pickup","title":"Pickup","intent":"orders","keywords":"pickup collect collection click store","text":"Demo shop offers free in-store pickup. Wait for the ready-for-pickup notification before visiting."},
+ {"id":"cancel","title":"Cancellation","intent":"orders","keywords":"cancel cancellation change modify order","text":"Demo shop permits cancellation before dispatch. For an order already dispatched, use the returns process."},
+ {"id":"warranty","title":"Warranty","intent":"policies","keywords":"warranty guarantee defect faulty repair","text":"Demo shop offers a 12-month warranty for manufacturing defects. Proof of purchase is required."},
+ {"id":"contact","title":"Contact","intent":"general","keywords":"contact email phone support help staff","text":"Demo shop support replies during opening hours. Use the human handoff ticket in this chat to contact the team."}
+]

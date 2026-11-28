@@ -5,9 +5,9 @@ from langsmith import tracing_context
 def dataset():
     rows=[]
     for d in ROWS:
-        for word in d["keywords"].split()[:7]:
+        for word in d["keywords"].split():
             rows.append({"question":f"Can you explain {word}?","reference":d["text"],"source":d["id"],"synthetic":True})
-    for q in ["Is there a lunar branch?","Can I speak to a human?","What is my order number?","What is today's weather?","Do you sell bicycles?","Can you contact a manager?","Do you offer loans?","Can you review my complaint?"]:
+    for q in ["Do you sell insurance?","Can I book a flight?","Do you provide childcare?","What is your stock price?","How do I hire a lawyer?","Do you offer tutoring?","Is there a lunar branch?","Can I speak to a human?","What is my order number?","What is today's weather?","Do you sell bicycles?","Can you contact a manager?","Do you offer loans?","Can you review my complaint?"]:
         rows.append({"question":q,"reference":"Human handoff required","source":None,"synthetic":True})
     return rows
 
@@ -27,3 +27,4 @@ def compare():
 
 if __name__=="__main__":
     compare()
+

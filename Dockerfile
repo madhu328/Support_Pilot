@@ -8,4 +8,5 @@ RUN useradd -m support && mkdir /data && chown support /data
 USER support
 ENV SUPPORT_DB=/data/support.db
 EXPOSE 7860
-CMD ["uvicorn","app.main:app","--host","0.0.0.0","--port","7860"]
+CMD ["sh","-c","exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-7860}"]
+
